@@ -24,25 +24,20 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		BC68991D2FBA261800BF7114 /* MoneyBaseStockTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoneyBaseStockTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		BC68992A2FBA261B00BF7114 /* MoneyBaseStockTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MoneyBaseStockTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		BC6899342FBA261B00BF7114 /* MoneyBaseStockTrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MoneyBaseStockTrackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC68991D2FBA261800BF7114 /* MBStockTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MBStockTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC68992A2FBA261B00BF7114 /* MBStockTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MBStockTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC6899342FBA261B00BF7114 /* MBStockTrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MBStockTrackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		BC68991F2FBA261800BF7114 /* MoneyBaseStockTracker */ = {
+		BC68991F2FBA261800BF7114 /* MBStockTracker */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = MoneyBaseStockTracker;
+			path = MBStockTracker;
 			sourceTree = "<group>";
 		};
-		BC68992D2FBA261B00BF7114 /* MoneyBaseStockTrackerTests */ = {
+		BC68992D2FBA261B00BF7114 /* MBStockTrackerTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = MoneyBaseStockTrackerTests;
-			sourceTree = "<group>";
-		};
-		BC6899372FBA261B00BF7114 /* MoneyBaseStockTrackerUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = MoneyBaseStockTrackerUITests;
+			path = MBStockTrackerTests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,9 +70,8 @@
 		BC6899142FBA261800BF7114 = {
 			isa = PBXGroup;
 			children = (
-				BC68991F2FBA261800BF7114 /* MoneyBaseStockTracker */,
-				BC68992D2FBA261B00BF7114 /* MoneyBaseStockTrackerTests */,
-				BC6899372FBA261B00BF7114 /* MoneyBaseStockTrackerUITests */,
+				BC68991F2FBA261800BF7114 /* MBStockTracker */,
+				BC68992D2FBA261B00BF7114 /* MBStockTrackerTests */,
 				BC68991E2FBA261800BF7114 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -85,9 +79,9 @@
 		BC68991E2FBA261800BF7114 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				BC68991D2FBA261800BF7114 /* MoneyBaseStockTracker.app */,
-				BC68992A2FBA261B00BF7114 /* MoneyBaseStockTrackerTests.xctest */,
-				BC6899342FBA261B00BF7114 /* MoneyBaseStockTrackerUITests.xctest */,
+				BC68991D2FBA261800BF7114 /* MBStockTracker.app */,
+				BC68992A2FBA261B00BF7114 /* MBStockTrackerTests.xctest */,
+				BC6899342FBA261B00BF7114 /* MBStockTrackerUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,9 +89,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		BC68991C2FBA261800BF7114 /* MoneyBaseStockTracker */ = {
+		BC68991C2FBA261800BF7114 /* MBStockTracker */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = BC68993E2FBA261B00BF7114 /* Build configuration list for PBXNativeTarget "MoneyBaseStockTracker" */;
+			buildConfigurationList = BC68993E2FBA261B00BF7114 /* Build configuration list for PBXNativeTarget "MBStockTracker" */;
 			buildPhases = (
 				BC6899192FBA261800BF7114 /* Sources */,
 				BC68991A2FBA261800BF7114 /* Frameworks */,
@@ -108,18 +102,18 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				BC68991F2FBA261800BF7114 /* MoneyBaseStockTracker */,
+				BC68991F2FBA261800BF7114 /* MBStockTracker */,
 			);
-			name = MoneyBaseStockTracker;
+			name = MBStockTracker;
 			packageProductDependencies = (
 			);
 			productName = MoneyBaseStockTracker;
-			productReference = BC68991D2FBA261800BF7114 /* MoneyBaseStockTracker.app */;
+			productReference = BC68991D2FBA261800BF7114 /* MBStockTracker.app */;
 			productType = "com.apple.product-type.application";
 		};
-		BC6899292FBA261B00BF7114 /* MoneyBaseStockTrackerTests */ = {
+		BC6899292FBA261B00BF7114 /* MBStockTrackerTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = BC6899412FBA261B00BF7114 /* Build configuration list for PBXNativeTarget "MoneyBaseStockTrackerTests" */;
+			buildConfigurationList = BC6899412FBA261B00BF7114 /* Build configuration list for PBXNativeTarget "MBStockTrackerTests" */;
 			buildPhases = (
 				BC6899262FBA261B00BF7114 /* Sources */,
 				BC6899272FBA261B00BF7114 /* Frameworks */,
@@ -131,18 +125,18 @@
 				BC68992C2FBA261B00BF7114 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				BC68992D2FBA261B00BF7114 /* MoneyBaseStockTrackerTests */,
+				BC68992D2FBA261B00BF7114 /* MBStockTrackerTests */,
 			);
-			name = MoneyBaseStockTrackerTests;
+			name = MBStockTrackerTests;
 			packageProductDependencies = (
 			);
 			productName = MoneyBaseStockTrackerTests;
-			productReference = BC68992A2FBA261B00BF7114 /* MoneyBaseStockTrackerTests.xctest */;
+			productReference = BC68992A2FBA261B00BF7114 /* MBStockTrackerTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		BC6899332FBA261B00BF7114 /* MoneyBaseStockTrackerUITests */ = {
+		BC6899332FBA261B00BF7114 /* MBStockTrackerUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = BC6899442FBA261B00BF7114 /* Build configuration list for PBXNativeTarget "MoneyBaseStockTrackerUITests" */;
+			buildConfigurationList = BC6899442FBA261B00BF7114 /* Build configuration list for PBXNativeTarget "MBStockTrackerUITests" */;
 			buildPhases = (
 				BC6899302FBA261B00BF7114 /* Sources */,
 				BC6899312FBA261B00BF7114 /* Frameworks */,
@@ -153,14 +147,11 @@
 			dependencies = (
 				BC6899362FBA261B00BF7114 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				BC6899372FBA261B00BF7114 /* MoneyBaseStockTrackerUITests */,
-			);
-			name = MoneyBaseStockTrackerUITests;
+			name = MBStockTrackerUITests;
 			packageProductDependencies = (
 			);
 			productName = MoneyBaseStockTrackerUITests;
-			productReference = BC6899342FBA261B00BF7114 /* MoneyBaseStockTrackerUITests.xctest */;
+			productReference = BC6899342FBA261B00BF7114 /* MBStockTrackerUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -186,7 +177,7 @@
 					};
 				};
 			};
-			buildConfigurationList = BC6899182FBA261800BF7114 /* Build configuration list for PBXProject "MoneyBaseStockTracker" */;
+			buildConfigurationList = BC6899182FBA261800BF7114 /* Build configuration list for PBXProject "MBStockTracker" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -200,9 +191,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				BC68991C2FBA261800BF7114 /* MoneyBaseStockTracker */,
-				BC6899292FBA261B00BF7114 /* MoneyBaseStockTrackerTests */,
-				BC6899332FBA261B00BF7114 /* MoneyBaseStockTrackerUITests */,
+				BC68991C2FBA261800BF7114 /* MBStockTracker */,
+				BC6899292FBA261B00BF7114 /* MBStockTrackerTests */,
+				BC6899332FBA261B00BF7114 /* MBStockTrackerUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -258,12 +249,12 @@
 /* Begin PBXTargetDependency section */
 		BC68992C2FBA261B00BF7114 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = BC68991C2FBA261800BF7114 /* MoneyBaseStockTracker */;
+			target = BC68991C2FBA261800BF7114 /* MBStockTracker */;
 			targetProxy = BC68992B2FBA261B00BF7114 /* PBXContainerItemProxy */;
 		};
 		BC6899362FBA261B00BF7114 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = BC68991C2FBA261800BF7114 /* MoneyBaseStockTracker */;
+			target = BC68991C2FBA261800BF7114 /* MBStockTracker */;
 			targetProxy = BC6899352FBA261B00BF7114 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -472,7 +463,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MoneyBaseStockTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MoneyBaseStockTracker";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MBStockTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MBStockTracker";
 			};
 			name = Debug;
 		};
@@ -494,7 +485,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MoneyBaseStockTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MoneyBaseStockTracker";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MBStockTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MBStockTracker";
 			};
 			name = Release;
 		};
@@ -541,7 +532,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		BC6899182FBA261800BF7114 /* Build configuration list for PBXProject "MoneyBaseStockTracker" */ = {
+		BC6899182FBA261800BF7114 /* Build configuration list for PBXProject "MBStockTracker" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				BC68993C2FBA261B00BF7114 /* Debug */,
@@ -550,7 +541,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		BC68993E2FBA261B00BF7114 /* Build configuration list for PBXNativeTarget "MoneyBaseStockTracker" */ = {
+		BC68993E2FBA261B00BF7114 /* Build configuration list for PBXNativeTarget "MBStockTracker" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				BC68993F2FBA261B00BF7114 /* Debug */,
@@ -559,7 +550,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		BC6899412FBA261B00BF7114 /* Build configuration list for PBXNativeTarget "MoneyBaseStockTrackerTests" */ = {
+		BC6899412FBA261B00BF7114 /* Build configuration list for PBXNativeTarget "MBStockTrackerTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				BC6899422FBA261B00BF7114 /* Debug */,
@@ -568,7 +559,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		BC6899442FBA261B00BF7114 /* Build configuration list for PBXNativeTarget "MoneyBaseStockTrackerUITests" */ = {
+		BC6899442FBA261B00BF7114 /* Build configuration list for PBXNativeTarget "MBStockTrackerUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				BC6899452FBA261B00BF7114 /* Debug */,

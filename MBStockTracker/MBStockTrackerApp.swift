@@ -1,6 +1,6 @@
 //
-//  MoneyBaseStockTrackerApp.swift
-//  MoneyBaseStockTracker
+//  MBStockTrackerApp.swift
+//  MBStockTracker
 //
 //  Created by Sultangazy Bukharbay on 17.05.2026.
 //
@@ -8,10 +8,10 @@
 import SwiftUI
 
 @main
-struct MoneyBaseStockTrackerApp: App {
+struct MBStockTrackerApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            StockListView()
         }
     }
 }
